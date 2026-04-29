@@ -1,0 +1,13 @@
+.pro{
+    height: 150px;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.det{
+    width: 90%;
+    max-width: none;
+}

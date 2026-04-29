@@ -1,0 +1,20 @@
+.detail{
+    height: 450px;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.char{
+    width: 600px;
+    max-width: none;
+    height: auto;
+    display: block;
+}
+
+.cd{
+    flex: 2;
+    text-align: center;
+}

@@ -1,0 +1,13 @@
+.intro{
+    height: 150px;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px 60px;
+}
+
+.ff{
+    max-width: 90%;
+}

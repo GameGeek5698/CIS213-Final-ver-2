@@ -1,0 +1,247 @@
+{
+  "Character Details": [
+    {
+      "id": 1,
+      "category": "name",
+      "title": "Character Name",
+      "description": "Ameheek"
+    },
+    {
+      "id": 2,
+      "category": "class",
+      "title": "Clsss",
+      "description": "Warrior"
+    },
+    {
+      "id": 3,
+      "category": "race",
+      "title": "Race",
+      "description": "Minthra"
+    },
+    {
+      "id": 4,
+      "category": "level",
+      "title": "Character Level",
+      "description": "28"
+    }
+  ],
+  "Trust Details": [
+    {
+      "id": 1,
+      "category": "trust",
+      "title": "Trust Name",
+      "description": "Valaineral"
+    },
+    {
+      "id": 2,
+      "category": "trust",
+      "title": "Trust Name",
+      "description": "Kupipi"
+    }
+  ],
+  "EXP Details": [
+    {
+      "id": 1,
+      "category": "exp",
+      "title": "Required Experience Points",
+      "description": "5,600 exp"
+    },
+    {
+      "id": 2,
+      "category": "hp",
+      "title": "HP",
+      "description": "496 hit points"
+    },
+    {
+      "id": 3,
+      "category": "mp",
+      "title": "MP",
+      "description": "3 mana points"
+    },
+
+    {
+      "id": 4,
+      "category": "str",
+      "title": "STR",
+      "description": "Strength: 29"
+    },
+    {
+      "id": 5,
+      "category": "dex",
+      "title": "DEX",
+      "description": "Dexterity: 33"
+    },
+    {
+      "id": 6,
+      "category": "vit",
+      "title": "VIT",
+      "description": "Vitality: 23"
+    },
+    {
+      "id": 7,
+      "category": "agi",
+      "title": "AGI",
+      "description": "Agility: 30"
+    },
+    {
+      "id": 8,
+      "category": "int",
+      "title": "INT",
+      "description": "Intellegence: 20"
+    },
+    {
+      "id": 9,
+      "category": "mnd",
+      "title": "MND",
+      "description": "Mind: 19"
+    },
+    {
+      "id": 10,
+      "category": "chr",
+      "title": "CHR",
+      "description": "Charisma: 19"
+    }
+  ],
+  "Skill Details": [
+    {
+      "id": 1,
+      "category": "wpn",
+      "title": "Weapon Skill",
+      "description": "Wasp Sting"
+    },
+    {
+      "id": 2,
+      "category": "wpn",
+      "title": "Weapon Skill",
+      "description": "Gust Slash"
+    },
+    {
+      "id": 3,
+      "category": "wpn",
+      "title": "Weapon Skill",
+      "description": "Shadowstich"
+    },
+    {
+      "id": 4,
+      "category": "job",
+      "title": "Job Skill",
+      "description": "Mighty Strikes"
+    },
+    {
+      "id": 5,
+      "category": "job",
+      "title": "Job Skill",
+      "description": "Provoke"
+    },
+    {
+      "id": 6,
+      "category": "job",
+      "title": "Job Skill",
+      "description": "Berserk"
+    },
+    {
+      "id": 7,
+      "category": "job",
+      "title": "Job Skill",
+      "description": "Defender"
+    }
+  ],
+  "Enemy Details": [
+    {
+      "id": 1,
+      "category": "enemy",
+      "title": "Enemy Type/Name",
+      "description": "Clipper"
+    },
+    {
+      "id": 2,
+      "category": "enemy",
+      "title": "Enemy Type/Name",
+      "description": "Land Worm"
+    },
+    {
+      "id": 3,
+      "category": "enemy",
+      "title": "Enemy Type/Name",
+      "description": "Seeker Bats"
+    },
+    {
+      "id": 4,
+      "category": "enemy",
+      "title": "Enemy Type/Name",
+      "description": "Greater Pugils"
+    },
+    {
+      "id": 5,
+      "category": "enemy",
+      "title": "Enemy Type/Name",
+      "description": "Gigas family"
+    },
+    {
+      "id": 6,
+      "category": "enemy",
+      "title": "Enemy Type/Name",
+      "description": "Acrophies"
+    }
+  ],
+  "Dunegon Details": [
+    {
+      "id": 1,
+      "category": "dungeon",
+      "title": "Dungeon Location",
+      "description": "Crawler's Nest"
+    },
+    {
+      "id": 2,
+      "category": "dungeon",
+      "title": "Dungeon Location",
+      "description": "Maze of Shakhrami"
+    },
+    {
+      "id": 3,
+      "category": "dungeon",
+      "title": "Enemy Type/Name",
+      "description": "Inner Horutoto Ruins"
+    }
+  ],
+  "Armor Details": [
+    {
+      "id": 1,
+      "category": "armor",
+      "title": "Armor Set",
+      "description": "Savage Gauntlets"
+    },
+    {
+      "id": 2,
+      "category": "armor",
+      "title": "Armor Set",
+      "description": "Savage Gaiters"
+    },
+    {
+      "id": 3,
+      "category": "armor",
+      "title": "Armor Set",
+      "description": "Savage Loincloth"
+    },
+    {
+      "id": 4,
+      "category": "armor",
+      "title": "Armor Set",
+      "description": "Savage Separates"
+    }
+  ],
+  "Weapon Details": [
+    {
+      "id": 1,
+      "category": "weapon",
+      "title": "Weapon",
+      "description": "Knife"
+    },
+    {
+      "id": 2,
+      "category": "weapon",
+      "title": "Weapon",
+      "description": "Broadsword"
+    }
+  ]
+}
